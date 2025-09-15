@@ -1,7 +1,56 @@
-<form action="https://hook.us2.make.com/4k94bgusw6lvplsjmn2jg0vnuwv7rfwy" method="post">
-  <button type="submit" name="preset_choice" value="Cat Show">Cat Show</button>
-  <button type="submit" name="preset_choice" value="Yeti Show">Yeti Show</button>
-  <button type="submit" name="preset_choice" value="ASMR">ASMR</button>
-  <button type="submit" name="preset_choice" value="Dragon Show">Dragon Show</button>
-  <button type="submit" name="preset_choice" value="Super Human">Super Human</button>
-</form>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Preset Selector</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: #f7f7f7;
+    }
+    .container {
+      background: #fff;
+      padding: 20px 30px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+    select, button {
+      font-size: 16px;
+      padding: 8px 12px;
+      margin-top: 10px;
+    }
+    button {
+      background: #4CAF50;
+      color: white;
+      border: none;
+      cursor: pointer;
+      border-radius: 6px;
+    }
+    button:hover {
+      background: #45a049;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>Select a Preset</h2>
+    <form action="https://hook.us2.make.com/4k94bgusw6lvplsjmn2jg0vnuwv7rfwy" method="post">
+      <select name="preset_choice" required>
+        <option value="">-- Choose an option --</option>
+        <option value="Cat Show">Cat Show</option>
+        <option value="Yeti Show">Yeti Show</option>
+        <option value="ASMR">ASMR</option>
+        <option value="Dragon Show">Dragon Show</option>
+        <option value="Super Human">Super Human</option>
+      </select>
+      <br>
+      <button type="submit">Submit</button>
+    </form>
+  </div>
+</body>
+</html>
